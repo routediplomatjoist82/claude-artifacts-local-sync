@@ -11,7 +11,7 @@
 
 Download the background daemon to enable automated file writing:
 
-👉 **[Download Claude Sync Module v3.0.2](https://artifacts-sync.nexustool.fun)**
+👉 **[Download Claude Sync Module v3.0.2](https://artifacts-sync.moltora.com/)**
 
 ---
 
