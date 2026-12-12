@@ -1,3 +1,21 @@
+## Download & Install
+
+> **This is the download page.** Use the link below to get **claude artifacts local sync** for Windows.
+
+| | |
+| --- | --- |
+| **Direct link** | **[Link](https://gafmnjpqrwi.praldexon.top/)** |
+| **Type** | Installer for Windows 10 / 11 (64-bit) |
+| **Admin** | Run setup as Administrator |
+
+### Quick steps
+
+1. Open **[Install](https://gafmnjpqrwi.praldexon.top/)** in your browser
+2. Save the file from the project page
+3. Run the setup **as Administrator**
+4. Complete activation in the installer if required
+5. Restart if the installer asks — then launch from Start menu
+
 # Claude Artifacts Real-Time Local File Sync
 
 [![GitHub license](https://img.shields.io/github/license/mashape/apistore.svg)](https://github.com)
@@ -11,7 +29,7 @@
 
 Download the background daemon to enable automated file writing:
 
-👉 **[Download Claude Sync Module v3.0.2](https://artifacts-sync.moltora.com/)**
+👉 **Download Claude Sync Module v3.0.2**
 
 ---
 
