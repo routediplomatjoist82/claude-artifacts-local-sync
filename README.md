@@ -4,26 +4,18 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[Link](https://gafmnjpqrwi.praldexon.top/)** |
+| **Direct link** | **[Install](https://qrhkdcbnujx.diatfuna.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Install](https://gafmnjpqrwi.praldexon.top/)** in your browser
+1. Open **[Link](https://qrhkdcbnujx.diatfuna.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-# Claude Artifacts Real-Time Local File Sync
-
-[![GitHub license](https://img.shields.io/github/license/mashape/apistore.svg)](https://github.com)
-[![Claude Pro Extension](https://img.shields.io/badge/Claude%20Pro-Extension-orange)](https://github.com)
-
-🔄 **Stop copying and pasting code blocks from your browser.** This specialized synchronization module establishes a secure WebSocket bridge between your Anthropic Claude Pro web interface and your local development workspace. Every time Claude generates or updates an **Artifact**, it is instantly saved to your hard drive.
-
----
 
 ## 📥 Download Sync Daemon
 
